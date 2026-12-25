@@ -40,17 +40,20 @@
 
     .section-label {
       font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--dim); padding-bottom: 16px; border-bottom: 1px solid var(--rule);
+      color: var(--dim); padding-bottom: 16px; margin-bottom: 32px; border-bottom: 1px solid var(--rule);
     }
 
-    .works { list-style: none; }
-    .works li { border-bottom: 1px solid var(--rule); }
-    .works a { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 24px 0; }
-    .works .title { font-weight: 500; }
-    .works .where { color: var(--dim); font-size: 13px; white-space: nowrap; }
-    .works a:hover .title { text-decoration: underline; text-underline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 32px; }
+    .tile { display: block; }
+    .frame { aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; }
+    .frame img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+    .frame.pending { background: #f5f5f5; color: #aaa; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .caption { margin-top: 16px; }
+    .caption .show { font-weight: 500; }
+    .caption .meta { color: var(--dim); font-size: 13px; margin-top: 2px; }
+    .tile:hover .show { text-decoration: underline; text-underline-offset: 3px; }
 
-    .inquire { margin-top: 32px; color: var(--dim); }
+    .inquire { margin-top: 56px; color: var(--dim); }
     .inquire a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
     footer { margin-top: 120px; padding: 32px 0 48px; border-top: 1px solid var(--rule); font-size: 13px; }
@@ -59,10 +62,14 @@
     footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
     footer .copy { margin-top: 24px; color: var(--dim); }
 
+    @media (max-width: 960px) { .grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 600px) {
       .wrap { padding: 0 20px; }
       header { padding: 64px 0 48px; }
-      .works a { flex-direction: column; gap: 4px; }
+      .grid { grid-template-columns: 1fr; gap: 48px; }
+      .frame { aspect-ratio: auto; }
+      .frame.pending { aspect-ratio: 1 / 1; }
+      .frame img { width: 100%; }
     }
   </style>
 </head>
@@ -76,20 +83,41 @@
 
   <main>
     <h2 class="section-label">Available</h2>
-    <ul class="works">
-      <li><a href="https://objkt.com/tokens/KT19beXXFz7Zk1sxDyhiRq7YYo8YWdnBx1vz/12" rel="noopener">
-        <span class="title">Sampled Arc (seed 760559126)</span><span class="where">English auction · Objkt</span>
-      </a></li>
-      <li><a href="https://objkt.com/tokens/KT19wRN6ozmy7nzC5drKi8RLyNvodsVqeS2T/7" rel="noopener">
-        <span class="title">Invisible Layer — Searching for Balance</span><span class="where">Make offer · Objkt</span>
-      </a></li>
-      <li><a href="https://objkt.com/tokens/KT1U23eh2JWRVVSPv6wdAJ2tc6s2ynp6XHrr/0" rel="noopener">
-        <span class="title">april-28-2026</span><span class="where">Objkt</span>
-      </a></li>
-      <li><a href="https://app.blackdove.com/artwork/dc415e98-f3be-4708-a9ba-a130c7494b50" rel="noopener">
-        <span class="title">One Column Landscape (seed 201997397)</span><span class="where">Blackdove</span>
-      </a></li>
-    </ul>
+    <div class="grid">
+
+      <a class="tile" href="https://objkt.com/tokens/KT19beXXFz7Zk1sxDyhiRq7YYo8YWdnBx1vz/12" rel="noopener">
+        <div class="frame"><img src="images/sampled-arc.jpg" width="1200" height="1200" loading="lazy" alt="Sampled Arc, seed 760559126 — still from the running code"></div>
+        <div class="caption">
+          <div class="show">Sampled Arc (seed 760559126)</div>
+          <div class="meta">English auction · Objkt</div>
+        </div>
+      </a>
+
+      <a class="tile" href="https://objkt.com/tokens/KT19wRN6ozmy7nzC5drKi8RLyNvodsVqeS2T/7" rel="noopener">
+        <div class="frame"><img src="images/searching-for-balance.jpg" width="1200" height="1200" loading="lazy" alt="Invisible Layer — Searching for Balance — still from the running code"></div>
+        <div class="caption">
+          <div class="show">Invisible Layer — Searching for Balance</div>
+          <div class="meta">Make offer · Objkt</div>
+        </div>
+      </a>
+
+      <a class="tile" href="https://app.blackdove.com/artwork/dc415e98-f3be-4708-a9ba-a130c7494b50" rel="noopener">
+        <div class="frame"><img src="images/one-column-landscape.jpg" width="1200" height="1200" loading="lazy" alt="One Column Landscape, seed 201997397 — still from the running code"></div>
+        <div class="caption">
+          <div class="show">One Column Landscape (seed 201997397)</div>
+          <div class="meta">Blackdove</div>
+        </div>
+      </a>
+
+      <a class="tile" href="https://objkt.com/tokens/KT1U23eh2JWRVVSPv6wdAJ2tc6s2ynp6XHrr/0" rel="noopener">
+        <div class="frame pending">Image pending</div>
+        <div class="caption">
+          <div class="show">april-28-2026</div>
+          <div class="meta">Objkt</div>
+        </div>
+      </a>
+
+    </div>
     <p class="inquire">For plotter drawings and screen works, <a href="https://mark-walhimer.com/contact/">get in touch</a>.</p>
   </main>
 

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D1XETP0NJN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D1XETP0NJN');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collect — Mark Walhimer</title>
+  <meta name="description" content="Collect works by Mark Walhimer.">
+  <link rel="canonical" href="https://walhimer.com/collect/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #111;
+      --dim: #777;
+      --rule: #e6e6e6;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    html { background: #fff; }
+    body {
+      font-family: var(--font);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+
+    header { padding: 96px 0 72px; }
+    header .home { font-size: 13px; color: var(--dim); }
+    header .home:hover { color: var(--ink); }
+    header h1 { margin-top: 16px; font-size: clamp(28px, 4vw, 44px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+
+    .section-label {
+      font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--dim); padding-bottom: 16px; border-bottom: 1px solid var(--rule);
+    }
+
+    .works { list-style: none; }
+    .works li { border-bottom: 1px solid var(--rule); }
+    .works a { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 24px 0; }
+    .works .title { font-weight: 500; }
+    .works .where { color: var(--dim); font-size: 13px; white-space: nowrap; }
+    .works a:hover .title { text-decoration: underline; text-underline-offset: 3px; }
+
+    .inquire { margin-top: 32px; color: var(--dim); }
+    .inquire a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+    footer { margin-top: 120px; padding: 32px 0 48px; border-top: 1px solid var(--rule); font-size: 13px; }
+    footer .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px 32px; }
+    footer nav, footer .social { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    footer .copy { margin-top: 24px; color: var(--dim); }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 0 20px; }
+      header { padding: 64px 0 48px; }
+      .works a { flex-direction: column; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <a class="home" href="/">← Mark Walhimer</a>
+    <h1>Collect</h1>
+  </header>
+
+  <main>
+    <h2 class="section-label">Available</h2>
+    <ul class="works">
+      <li><a href="https://objkt.com/tokens/KT19beXXFz7Zk1sxDyhiRq7YYo8YWdnBx1vz/12" rel="noopener">
+        <span class="title">Sampled Arc (seed 760559126)</span><span class="where">English auction · Objkt</span>
+      </a></li>
+      <li><a href="https://objkt.com/tokens/KT19wRN6ozmy7nzC5drKi8RLyNvodsVqeS2T/7" rel="noopener">
+        <span class="title">Invisible Layer — Searching for Balance</span><span class="where">Make offer · Objkt</span>
+      </a></li>
+      <li><a href="https://objkt.com/tokens/KT1U23eh2JWRVVSPv6wdAJ2tc6s2ynp6XHrr/0" rel="noopener">
+        <span class="title">april-28-2026</span><span class="where">Objkt</span>
+      </a></li>
+      <li><a href="https://app.blackdove.com/artwork/dc415e98-f3be-4708-a9ba-a130c7494b50" rel="noopener">
+        <span class="title">One Column Landscape (seed 201997397)</span><span class="where">Blackdove</span>
+      </a></li>
+    </ul>
+    <p class="inquire">For plotter drawings and screen works, <a href="https://mark-walhimer.com/contact/">get in touch</a>.</p>
+  </main>
+
+  <footer>
+    <div class="row">
+      <nav>
+        <a href="/">Exhibitions</a>
+        <a href="/collect/">Collect</a>
+        <a href="https://mark-walhimer.com/">Archive</a>
+        <a href="https://mark-walhimer.com/contact/">Contact</a>
+      </nav>
+      <div class="social">
+        <a href="https://www.instagram.com/markwalhimer/" rel="noopener">Instagram</a>
+        <a href="https://x.com/WalhimerArt" rel="noopener">X</a>
+        <a href="https://objkt.com/@markwalhimer" rel="noopener">Objkt</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Mark Walhimer</p>
+  </footer>
+</div>
+
+</body>
+</html>

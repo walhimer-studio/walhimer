@@ -1,0 +1,9 @@
+# robots.txt for https://walhimer.com/
+
+User-agent: *
+Allow: /
+Disallow: /*?seed=
+Disallow: /*?format=
+Disallow: /*?seconds=
+
+Sitemap: https://walhimer.com/sitemap.xml

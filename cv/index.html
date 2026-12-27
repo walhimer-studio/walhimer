@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D1XETP0NJN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D1XETP0NJN');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV — Mark Walhimer</title>
+  <meta name="description" content="Mark Walhimer (1964) is a new media, generative, and systems-based artist working in digital installation art.">
+  <link rel="canonical" href="https://walhimer.com/cv/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #111;
+      --dim: #777;
+      --rule: #e6e6e6;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    html { background: #fff; }
+    body {
+      font-family: var(--font);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+
+    header { padding: 96px 0 72px; }
+    header .home { font-size: 13px; color: var(--dim); }
+    header .home:hover { color: var(--ink); }
+    header h1 { margin-top: 16px; font-size: clamp(28px, 4vw, 44px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+
+    .section-label {
+      font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--dim); padding-bottom: 16px; margin-bottom: 32px; border-bottom: 1px solid var(--rule);
+      margin-top: 72px;
+    }
+    .statement { max-width: 40em; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.65; }
+    .statement p + p { margin-top: 1.2em; }
+
+    .entries { list-style: none; max-width: 40em; font-size: clamp(16px, 1.4vw, 17px); line-height: 1.5; }
+    .entries li + li { margin-top: 20px; }
+    .entries .title { font-weight: 500; }
+    .entries .detail { color: var(--dim); font-size: 14px; margin-top: 2px; }
+
+    footer { margin-top: 120px; padding: 32px 0 48px; border-top: 1px solid var(--rule); font-size: 13px; }
+    footer .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px 32px; }
+    footer nav, footer .social { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    footer .copy { margin-top: 24px; color: var(--dim); }
+
+    .menu-btn {
+      position: fixed; top: 24px; right: 24px; z-index: 20;
+      width: 44px; height: 44px; border: 0; background: #fff; cursor: pointer;
+      display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px;
+    }
+    .menu-btn span { display: block; width: 22px; height: 1.5px; background: var(--ink); transition: transform .2s, opacity .2s; }
+    .menu-open .menu-btn span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .menu-open .menu-btn span:nth-child(2) { opacity: 0; }
+    .menu-open .menu-btn span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+    .menu-panel {
+      display: none; position: fixed; top: 0; right: 0; z-index: 10; min-width: 240px;
+      padding: 88px 40px 32px; background: #fff;
+      border-left: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    }
+    .menu-open .menu-panel { display: block; }
+    .menu-panel a { display: block; padding: 6px 0; font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
+    .menu-panel a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .menu-panel a[aria-current="page"] { color: var(--dim); }
+
+    @media (max-width: 600px) {
+      .menu-btn { top: 12px; right: 12px; }
+      .menu-panel { left: 0; border-left: 0; }
+      .wrap { padding: 0 20px; }
+      header { padding: 64px 0 48px; }
+    }
+  </style>
+</head>
+<body>
+
+<button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+<nav class="menu-panel" id="site-menu" aria-label="Site">
+  <a href="/">Home</a>
+  <a href="/collect/">Collect</a>
+  <a href="/about/">About</a>
+</nav>
+
+<div class="wrap">
+  <header>
+    <a class="home" href="/about/">← About</a>
+    <h1>CV</h1>
+  </header>
+
+  <main>
+    <div class="statement">
+      <p>Mark Walhimer (1964) is a new media, generative, and systems-based artist working in digital installation art. Through Machine DNA — one seed, many bodies — he builds live, generative environments. Artwork series include Surrender Machines, Centered, Witness Mirror, and Artificial Flowers.</p>
+      <p>Working in p5.js, WebGL, and GLSL shaders, he builds browser-based works that run live, generate in real time, and change with every viewing. The work explores acceptance, control, and agency — emergence, translucency, co-creation, and the conditions under which shared space produces something no single author could make alone.</p>
+      <p>He began his career in the studio of Judy Pfaff in 1985 and Donald Lipski in 1987. Earlier institutional work — including Museum Planning LLC, the Museum of Arts &amp; Sciences in Macon, Georgia, design consulting for the Smithsonian Institution, and project direction for the Children’s Museum of Indianapolis — spans three continents and informs a practice concerned with spaces that respond to the people who inhabit them.</p>
+      <p>Walhimer is a Fulbright Specialist and the author of two books published by Bloomsbury Publishing: Museums 101 and Designing Museum Experiences. He has taught at the Georgia Institute of Technology and at Tec de Monterrey in Mexico City.</p>
+    </div>
+
+    <h2 class="section-label">Exhibitions · 2026</h2>
+    <ul class="entries">
+      <li><div class="title">Async Museum — Bloom / Release — Four Walls</div><div class="detail">Immersive browser installation · Live</div></li>
+      <li><div class="title">Art Commissions on Tezos (ACTZ), Myths &amp; Legends</div><div class="detail">Objkt · June 2026 · curated by TanTan and 328Jesse</div></li>
+      <li><div class="title">Miradas Tangentes</div><div class="detail">Sala Siroco, Madrid · 13 February 2026 · curated by @luzotxoa</div></li>
+    </ul>
+
+    <h2 class="section-label">Residencies · 2026</h2>
+    <ul class="entries">
+      <li><div class="title">Artist Commons</div><div class="detail">Summer 2026 cohort · one-year artist residency · Studio index</div></li>
+      <li><div class="title">Loop Art Critique / Institute of Contemporary Art</div><div class="detail">Cohort #21 · April 2026 · curated by Doreen Rios</div></li>
+    </ul>
+
+    <h2 class="section-label">Publications</h2>
+    <ul class="entries">
+      <li><div class="title">Designing Museum Experiences</div><div class="detail">Mark Walhimer · Bloomsbury · 2021</div></li>
+      <li><div class="title">Museums 101</div><div class="detail">Mark Walhimer · Bloomsbury · 2015</div></li>
+    </ul>
+
+    <h2 class="section-label">Selected Positions</h2>
+    <ul class="entries">
+      <li><div class="title">Managing Partner</div><div class="detail">2009–present · Museum Planning LLC</div></li>
+      <li><div class="title">Executive Director</div><div class="detail">2024–2025 · Museum of Arts &amp; Sciences, Macon, Georgia</div></li>
+      <li><div class="title">Interim Director</div><div class="detail">2023–2024 · Frehner Museum of Natural History, Cedar City, Utah</div></li>
+      <li><div class="title">Exhibits Project Manager</div><div class="detail">2008–2009 · Children’s Museum of Indianapolis</div></li>
+      <li><div class="title">Chief Operating Officer</div><div class="detail">2004–2008 · Academy Studios, Novato, California · Smithsonian and museum master planning</div></li>
+    </ul>
+
+    <h2 class="section-label">Teaching</h2>
+    <ul class="entries">
+      <li><div class="title">Industrial Design Studio &amp; Exhibition Design</div><div class="detail">Georgia Institute of Technology · Tec de Monterrey · Ibero</div></li>
+    </ul>
+
+    <h2 class="section-label">Education</h2>
+    <ul class="entries">
+      <li><div class="title">Master of Industrial Design</div><div class="detail">Pratt Institute, Brooklyn, New York · 1992</div></li>
+      <li><div class="title">Bachelor of Science, Fine Arts</div><div class="detail">Skidmore College, Saratoga Springs, New York · 1985</div></li>
+    </ul>
+
+    <h2 class="section-label">Early Career</h2>
+    <ul class="entries">
+      <li><div class="title">Studio of Judy Pfaff</div><div class="detail">1985</div></li>
+      <li><div class="title">Studio of Donald Lipski</div><div class="detail">1987</div></li>
+    </ul>
+
+    <h2 class="section-label">Memberships &amp; Honors</h2>
+    <ul class="entries">
+      <li><div class="title">American Alliance of Museums (AAM)</div></li>
+      <li><div class="title">Association of Science-Technology Centers (ASTC)</div></li>
+      <li><div class="title">Fulbright Specialist</div><div class="detail">Roster recipient</div></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="row">
+      <nav>
+        <a href="/">Exhibitions</a>
+        <a href="/collect/">Collect</a>
+        <a href="/about/">About</a>
+        <a href="/links/">Links</a>
+      </nav>
+      <div class="social">
+        <a href="https://www.instagram.com/markwalhimer/" rel="noopener">Instagram</a>
+        <a href="https://x.com/WalhimerArt" rel="noopener">X</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Mark Walhimer</p>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var btn = document.querySelector(".menu-btn");
+    function setOpen(open) {
+      document.body.classList.toggle("menu-open", open);
+      btn.setAttribute("aria-expanded", open);
+    }
+    btn.addEventListener("click", function () { setOpen(!document.body.classList.contains("menu-open")); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+  })();
+</script>
+
+</body>
+</html>
